@@ -1,0 +1,169 @@
+body{
+font-family:Arial;
+background:#f4f6f9;
+margin:0;
+padding:20px;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header div{
+display:flex;
+gap:10px;
+}
+
+.cards{
+display:flex;
+gap:20px;
+margin:20px 0;
+}
+
+.card{
+flex:1;
+padding:20px;
+border-radius:10px;
+color:white;
+font-size:20px;
+}
+
+.receita{
+background:#2ecc71;
+}
+
+.despesa{
+background:#e74c3c;
+}
+
+.saldo{
+background:#3498db;
+}
+
+.form{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin-bottom:20px;
+}
+
+input,select,button{
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+background:#3498db;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+}
+
+th,td{
+padding:10px;
+border-bottom:1px solid #ddd;
+text-align:center;
+}
+
+.graficos{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+margin-top:40px;
+}
+
+.dark{
+background:#1e1e1e;
+color:white;
+}
+
+.dark table{
+background:#2a2a2a;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+  
+  header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  header h1 {
+    font-size: 20px;
+    margin: 0;
+  }
+  
+  header div {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  header button {
+    width: 100%;
+  }
+  
+  .cards {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .card {
+    font-size: 18px;
+  }
+  
+  .form {
+    flex-direction: column;
+  }
+  
+  .form input,
+  .form select,
+  .form button {
+    width: 100%;
+  }
+  
+  table {
+    font-size: 12px;
+  }
+  
+  th, td {
+    padding: 8px 4px;
+  }
+  
+  .graficos {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 18px;
+  }
+  
+  .card {
+    padding: 15px;
+    font-size: 16px;
+  }
+  
+  table {
+    font-size: 10px;
+  }
+  
+  th, td {
+    padding: 6px 2px;
+  }
+}
